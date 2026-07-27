@@ -34,23 +34,23 @@ classifiers = [
     "Topic :: System :: Systems Administration",
 ]
 dependencies = [
-    "click>=8.1",
-    "pyyaml>=6.0",
-    "rich>=13.0",
+    "click>=8.4.2",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
     "tomli>=2.0; python_version < '3.11'",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0",
-    "pytest-cov>=5.0",
-    "ruff>=0.5",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.16.0",
 ]
 # Tools used by gating CI jobs and the release pipeline. Pinned exactly so an
 # upstream release cannot change CI behaviour without a reviewable Dependabot
 # PR (this table is watched by the pip ecosystem in .github/dependabot.yml).
 ci = [
-    "zizmor==1.26.1",
+    "zizmor==1.28.0",
     "build==1.5.0",
     "twine==6.2.0",
 ]
